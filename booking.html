@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Booking | Scissors Sisters Fashion Design</title>
+    <meta name="description" content="Book wedding décor, engagement setups, and outdoor event styling with a mobile-friendly WhatsApp booking form." />
+    <meta name="theme-color" content="#c89a4f" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body class="page" data-page="booking">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div data-shell="header"></div>
+    <main id="content">
+      <section class="page-hero reveal" style="--hero-image: url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=80')">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow" data-i18n="booking.hero.eyebrow">Fast booking</span>
+            <h1 data-i18n="booking.hero.title">Reserve your date in minutes</h1>
+            <p data-i18n="booking.hero.subtitle">Share the basics and we will confirm availability, theme direction, and the right décor package for your event.</p>
+          </div>
+          <div class="hero-panel">
+            <div class="feature-grid">
+              <div class="stat-card">
+                <strong>WhatsApp</strong>
+                <span>Instant response and quick sharing of stage ideas.</span>
+              </div>
+              <div class="stat-card">
+                <strong>Mobile friendly</strong>
+                <span>Easy to fill on any phone while planning the event.</span>
+              </div>
+              <div class="stat-card">
+                <strong>Custom quote</strong>
+                <span>Package suggestions based on venue, guest count, and style.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="story-grid">
+          <div class="form-card">
+            <div class="section-head">
+              <span class="eyebrow" data-i18n="booking.form.title">Booking form</span>
+              <h2 data-i18n="booking.form.title">Booking form</h2>
+              <p data-i18n="booking.form.subtitle">We usually reply on WhatsApp first so you can review ideas and pricing quickly.</p>
+            </div>
+            <form class="form-grid" data-booking-form>
+              <label class="form-group">
+                <span data-i18n="booking.name">Name</span>
+                <input class="form-control" name="name" type="text" placeholder="Your name" required data-i18n-placeholder="booking.name" />
+              </label>
+              <label class="form-group">
+                <span data-i18n="booking.phone">Phone number</span>
+                <input class="form-control" name="phone" type="tel" placeholder="+91 98765 43210" required data-i18n-placeholder="booking.phone" />
+              </label>
+              <label class="form-group">
+                <span data-i18n="booking.event">Event type</span>
+                <select class="form-control" name="event" required>
+                  <option>Wedding</option>
+                  <option>Engagement</option>
+                  <option>Outdoor function</option>
+                  <option>Birthday / Party</option>
+                </select>
+              </label>
+              <label class="form-group">
+                <span data-i18n="booking.date">Event date</span>
+                <input class="form-control" name="date" type="date" required />
+              </label>
+              <label class="form-group full">
+                <span data-i18n="booking.location">Location</span>
+                <input class="form-control" name="location" type="text" placeholder="Kanyakumari / nearby area" required data-i18n-placeholder="booking.location" />
+              </label>
+              <label class="form-group">
+                <span data-i18n="booking.decor">Decoration type</span>
+                <select class="form-control" name="decor" required>
+                  <option>Wedding stage</option>
+                  <option>Engagement setup</option>
+                  <option>Outdoor/home function</option>
+                  <option>Floral / lighting theme</option>
+                </select>
+              </label>
+              <label class="form-group full">
+                <span data-i18n="booking.message">Tell us about your theme, budget, or special requests</span>
+                <textarea class="form-control" name="message" placeholder="Share colors, guest count, and any special requirements" data-i18n-placeholder="booking.message"></textarea>
+              </label>
+              <div class="form-group full">
+                <button class="btn btn-primary" type="submit" data-i18n="booking.submit">Send Booking via WhatsApp</button>
+                <p class="help-text" data-i18n="booking.note">We will reply with availability, décor ideas, and the next steps.</p>
+              </div>
+            </form>
+          </div>
+          <aside class="panel-card">
+            <span class="eyebrow">Before you book</span>
+            <h2>What helps us quote faster</h2>
+            <ul class="checklist">
+              <li>Venue size and type</li>
+              <li>Expected guest count</li>
+              <li>Preferred theme colors</li>
+              <li>Any lighting or floral requests</li>
+            </ul>
+            <div class="divider"></div>
+            <a class="btn btn-whatsapp" data-whatsapp-booking href="#" target="_blank" rel="noopener">Open WhatsApp Booking</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer data-shell="footer"></footer>
+    <a class="floating-whatsapp" data-whatsapp-quick href="#" target="_blank" rel="noopener" aria-label="WhatsApp quick enquiry">W</a>
+  </body>
+</html>

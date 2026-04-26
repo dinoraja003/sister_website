@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin Demo | Scissors Sisters Fashion Design</title>
+    <meta name="description" content="Lightweight admin demo for booking management and lead tracking." />
+    <meta name="theme-color" content="#c89a4f" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body class="page" data-page="admin">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div data-shell="header"></div>
+    <main id="content">
+      <section class="page-hero reveal" style="--hero-image: url('https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1600&q=80')">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow" data-i18n="admin.hero.eyebrow">Admin panel</span>
+            <h1 data-i18n="admin.hero.title">Booking dashboard and lead management</h1>
+            <p data-i18n="admin.hero.subtitle">A lightweight admin view for bookings, statuses, lead quality, and quick response tracking.</p>
+          </div>
+          <div class="hero-panel">
+            <div class="admin-banner" data-i18n="admin.note">Connect this panel to the Rails backend and PostgreSQL when you are ready to store bookings permanently.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="admin-grid">
+          <div class="stat-card">
+            <strong>18</strong>
+            <span data-i18n="admin.stats.one">New inquiries</span>
+          </div>
+          <div class="stat-card">
+            <strong>11</strong>
+            <span data-i18n="admin.stats.two">Confirmed events</span>
+          </div>
+          <div class="stat-card">
+            <strong>7</strong>
+            <span data-i18n="admin.stats.three">Pending follow-up</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="table-card">
+          <div class="section-head center">
+            <span class="eyebrow">Recent bookings</span>
+            <h2>Lead board</h2>
+          </div>
+          <table class="table">
+            <thead>
+              <tr>
+                <th data-i18n="admin.table.date">Date</th>
+                <th data-i18n="admin.table.client">Client</th>
+                <th data-i18n="admin.table.event">Event</th>
+                <th data-i18n="admin.table.status">Status</th>
+                <th data-i18n="admin.table.value">Package</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>May 12</td>
+                <td>Priya S.</td>
+                <td>Wedding</td>
+                <td><span class="status">Confirmed</span></td>
+                <td>Premium</td>
+              </tr>
+              <tr>
+                <td>May 18</td>
+                <td>Rohit K.</td>
+                <td>Engagement</td>
+                <td><span class="status pending">Pending</span></td>
+                <td>Standard</td>
+              </tr>
+              <tr>
+                <td>May 26</td>
+                <td>Selvi Family</td>
+                <td>Outdoor function</td>
+                <td><span class="status">Confirmed</span></td>
+                <td>Custom</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <footer data-shell="footer"></footer>
+    <a class="floating-whatsapp" data-whatsapp-quick href="#" target="_blank" rel="noopener" aria-label="WhatsApp quick enquiry">W</a>
+  </body>
+</html>
